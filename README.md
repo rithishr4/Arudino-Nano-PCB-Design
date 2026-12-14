@@ -3,10 +3,12 @@ Tried the arudino nano's schematic and pcb layout using KiCad
 
 Arduino Nano Development Board – KiCad
 
-My next PCB design project using KiCad!
+---
+#My next PCB design project using KiCad!
 
 Currently, I've completed the schematic design of an Arduino Nano Development Board by following a tutorial.
 
+---
 ##Project Progress
 
 - [x] Schematic Design
@@ -16,9 +18,11 @@ Currently, I've completed the schematic design of an Arduino Nano Development Bo
 - [ ] Design Rule Check (DRC)
 - [ ] Final PCB Design
 
-##Design View 
+##Design Preiew 
 1. Schematic View
+![Schematic](Images/schematic.png)
 
+---
 ##Tools Used
 
 - KiCad
